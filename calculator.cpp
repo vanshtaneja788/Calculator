@@ -2,7 +2,7 @@
 using namespace std;
 
 int calculate(int a, int b) {
-    return a + b;
+    return a * b;
 }
 
 int main() {
